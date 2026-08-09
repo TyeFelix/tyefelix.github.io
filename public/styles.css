@@ -452,6 +452,7 @@ section.bg-primary .section-lead { color: rgba(255,255,255,0.65); }
 .step-body p { font-size: 0.875rem; color: var(--muted-fg); }
 
 .methodology-image {
+  src: /images/methodology-desk.jpg;
   height: 36rem;
   background: var(--muted-bg);
   position: relative;
